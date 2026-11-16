@@ -72,11 +72,11 @@ To explore the project locally:
 
 Clone the repository:
 
-git clone YOUR-REPOSITORY-URL
+git clone https://github.com/Just-Njiraini/First-Personal-Website
 
 Navigate to the project directory:
 
-cd YOUR-REPOSITORY-NAME
+cd First-Personal-Website
 
 Open index.html in your preferred browser.
 
